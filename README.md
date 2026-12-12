@@ -21,21 +21,21 @@
 
 ---
 ## Business Questions Addressed
-*What is the average lead time for surgical SKUs grouped by supplier?
+* What is the average lead time for surgical SKUs grouped by supplier?
 
-*Which region orders the lowest total volume of surgical SKUs and how many distinct orders were placed?
+* Which region orders the lowest total volume of surgical SKUs and how many distinct orders were placed?
 
-*How many High, Medium, and Low risk transactions is each supplier associated with?
+* How many High, Medium, and Low risk transactions is each supplier associated with?
 
 
 ---
 ## Technical Tool Stack
 
-	*Bigquery SQL: Queried relational data to calculate order aggregates, quantify unit totals, and identify supplier dependencies.
+	* Bigquery SQL: Queried relational data to calculate order aggregates, quantify unit totals, and identify supplier dependencies.
   
-	*Excel: Conducted initial data auditing, inspected raw Kaggle data for missing values/formatting consistency, and created preliminary exploratory visuals.
+	* Excel: Conducted initial data auditing, inspected raw Kaggle data for missing values/formatting consistency, and created preliminary exploratory visuals.
   
-	*Tableau Public: Built the final, interactive executive dashboard, applying custom risk color coding, standardized layout containers, and dynamic formatting.
+	* Tableau Public: Built the final, interactive executive dashboard, applying custom risk color coding, standardized layout containers, and dynamic formatting.
 ---
 ## Data Analysis and SQL Queries
 ### Question 1: What is the average lead time for surgical SKUs grouped by supplier?
