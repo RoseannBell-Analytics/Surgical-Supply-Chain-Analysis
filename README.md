@@ -5,11 +5,11 @@
 
 **Key Findings:**
 
-*Discovered critical lead-time variances across high-volume surgical SKUs.
+* Discovered critical lead-time variances across high-volume surgical SKUs.
   
-*Identified regional order volume imbalances causing fulfillment inefficiencies.
+* Identified regional order volume imbalances causing fulfillment inefficiencies.
 
-*Highlighted a multi-factor risk profile to categorize supplier dependability.
+* Highlighted a multi-factor risk profile to categorize supplier dependability.
 
 **Business Impact**: Mitigates the risk of surgical stock-outs, reduces supply waste from expired inventory, and eliminates unnecessary spending on freight costs.
 
