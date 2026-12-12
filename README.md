@@ -17,7 +17,7 @@
 ## Project Links
 •	**Tableau** [Interactive Tableau Dashboard] ( https://public.tableau.com/app/profile/roseann.bell/viz/HealthcareSupplyChainRisks/Dashboard1)
 
-•	**Dataset** [Kaggle Supply Chain Dataset (1400+ transactional records)(https://public.tableau.com/app/profile/roseann.bell/viz/HealthcareSupplyChainRisks/Dashboard1)
+•	**Dataset** [Kaggle Supply Chain Dataset (1400+ transactional records) https://www.kaggle.com/datasets/nevinfritsch/medical-supply-chain-and-inventory-risk-analysis
 
 ---
 ## Business Questions Addressed
